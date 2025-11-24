@@ -1,0 +1,121 @@
+
+void main() {
+  print("Hola, Dart!");
+
+  // Variables
+  var myString = "Esto es una cadena de texto";
+  myString = "Aqui cambia el texto";
+  print(myString);
+
+  String myString2 = "Esto es otra cadena de texto";
+  print(myString2);
+
+  var myInt = 7;
+  myInt = myInt + 4;
+  print(myInt);
+  print(myInt - 1);
+  print(myInt);
+
+  int myInt2 = 5;
+  print(myInt2);
+
+  var myDouble = 6.5;
+  print(myDouble);
+
+  myDouble = 6;
+  print(myDouble);
+
+  double myDouble2 = 123.56;
+  print(myDouble2);
+
+  var myBool = false;
+  myBool = true;
+  print(myBool);
+
+  // Constantes
+  final myFinalInt = myInt;
+  print(myFinalInt);
+
+  const myConst = "Mi propiedad aqui es constante";
+
+  // Control de flujo
+  if (myInt == 10 && myString == "Hola") {
+    print("El valor es 10");
+  } else if (myInt == 11 || myString == "Hola") {
+    print("El valor es 11");
+  } else {
+    print("El valor no es 10 ni 11");
+  }
+
+  // Funciones
+  myFunction();
+  var myReturn = myFunctionWithReturn();
+  print(myReturn);
+
+  // Listas
+  var myList = ["David", "Stalin", "@david", "David"];
+  print(myList);
+  print(myList[0]);
+
+  // Sets
+  var mySet = {"David", "Stalin", "@david", "Davidd"};
+  print(mySet);
+
+  // Mapas
+  var myMap = {"David": 21, "Stalin": 21};
+  print(myMap);
+  print(myMap["David"]);
+
+  var myMap2 = Map<String, int>();
+  myMap2["David"] = 21;
+  myMap2["Stalin"] = 21;
+
+  // Bucles
+  for (final value in myList) {
+    print(value);
+  }
+
+  var myCounter = 0;
+
+  while (myCounter <= myInt) {
+    print(myCounter);
+    myCounter++;
+  }
+
+  // Clases
+  var myClass = MyClass("David Stalin", 21);
+  print(myClass.name);
+  print(myClass.age);
+
+  // Opcionales
+  String? myOptionalString;
+  print(myOptionalString);
+
+  myOptionalString = "Mi valor no nulo";
+  print(myOptionalString);
+  myOptionalString = null;
+  print(myOptionalString);
+
+  // Enum
+  print(MyEnum.dart);
+}
+
+// Funciones
+void myFunction() {
+  print("Esto es una función");
+}
+
+String myFunctionWithReturn() {
+  return "Esto es una función con retorno";
+}
+
+// Clases
+class MyClass {
+  String name;
+  int age;
+
+  MyClass(this.name, this.age);
+}
+
+// Enum
+enum MyEnum { dart, python, swift, java, kotlin }
